@@ -1,0 +1,9 @@
+build/
+*.db
+*.db-journal
+*.o
+*.a
+*.so
+*.exe
+.vscode/
+.DS_Store
